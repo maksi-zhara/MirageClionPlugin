@@ -1,0 +1,4 @@
+[Project]
+name = "sample-app"
+version = "1.2.3"
+buildDir = "out/build"
